@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Voice News</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h2>📰 AI Voice News</h2>
+    <div class="nav-links">
+        <button onclick="loadCategory('general')">Home</button>
+        <button onclick="loadCategory('technology')">Tech</button>
+        <button onclick="loadCategory('sports')">Sports</button>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Stay Updated. Listen Smarter 🎧</h1>
+    <p>Your AI-powered voice news experience</p>
+</section>
+
+<!-- CONTROLS -->
+<section class="controls">
+    <select id="voice">
+        <option value="female">Female Voice</option>
+        <option value="male">Male Voice</option>
+    </select>
+
+    <select id="speed">
+        <option value="1">Normal</option>
+        <option value="1.3">Fast</option>
+        <option value="0.7">Slow</option>
+    </select>
+
+    <button onclick="toggleDarkMode()">🌙</button>
+</section>
+
+<!-- NEWS GRID -->
+<div id="news-container" class="grid"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
